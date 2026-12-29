@@ -5,3 +5,4 @@ feature-3 done - changed by Strategy-1
 this is a todo feature which will contain a boolean , text.
 
 this is a feature for mcqs and its design
+this is before the conflict
