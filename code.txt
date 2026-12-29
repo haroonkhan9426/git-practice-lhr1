@@ -1,2 +1,2 @@
 feature-2 done
-feature-3 done
+feature-3 done - updated by strategy-2
