@@ -1,3 +1,5 @@
 feature-1 done
 feature-2 done
 feature-3 done - changed by Strategy-1
+
+this is a todo feature which will contain a boolean , text.
